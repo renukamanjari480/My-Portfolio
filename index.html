@@ -232,7 +232,6 @@
           { name: 'About', href: '#about' },
           { name: 'Skills', href: '#skills' },
           { name: 'Projects', href: '#projects' },
-		  { name: 'Certifications', href: '#certifications' },
           { name: 'Contact', href: '#contact' },
         ];
 
@@ -321,13 +320,24 @@
                   Connect With Me
                 </a>
                 
+                {/* Download Resume Button Placed in Comments  */}
+                {/* 
+                <a
+                  href="#"
+                  onClick={(e) => { e.preventDefault(); alert('Resume configured as mock. Replace with your actual document URL.'); }}
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-slate-300/30 hover:bg-slate-100/10 transition-colors text-sm font-medium"
+                >
+                  <i data-lucide="download" class="w-4 h-4"></i> Download Resume
+                </a>
+                */}
               </div>
 
+              {/* Verified Hero Active Links */}
               <div className="mt-12 flex justify-center gap-6 text-slate-400">
-                <a href="https://github.com" target="_blank" rel="noreferrer" className="hover:text-cyan-400 transition-colors">
+                <a href="https://github.com/renukamanjari480" target="_blank" rel="noreferrer" className="hover:text-cyan-400 transition-colors">
                   <i data-lucide="github" class="w-5 h-5"></i>
                 </a>
-                <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="hover:text-cyan-400 transition-colors">
+                <a href="https://www.linkedin.com/in/renuka-manjari-gudipati-0b7001371?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noreferrer" className="hover:text-cyan-400 transition-colors">
                   <i data-lucide="linkedin" class="w-5 h-5"></i>
                 </a>
                 <a href="mailto:renukamanjari480@gmail.com" className="hover:text-cyan-400 transition-colors">
@@ -442,9 +452,28 @@
         const list = [
           {
             title: "3D Java Game",
-            desc: "Constructed an architecture leveraging customized math libraries to calculate pixel perspective rendering.",
-            tech: ["Java", "Linear Algebra", "Graphic Engine Logic"]
-          }
+            desc: "Constructed an visually attractive game.",
+            tech: ["Java", "Linear Algebra", "Graphic Engine Logic"],
+            github: "https://github.com/renukamanjari480"
+          },
+          /*{
+            title: "Automation Sync Workflows",
+            desc: "Automated student database registration using integration channels to optimize cross-platform record matching.",
+            tech: ["Python", "Make.com", "API Routing"],
+            link: "https://example.com"
+          },
+          {
+            title: "Quantum Simulation Matrix",
+            desc: "Applied basic vector states using computational libraries to simulate circuit executions locally.",
+            tech: ["Python", "Qiskit", "Jupyter Framework"],
+            github: "https://github.com/renukamanjari480"
+          },
+          {
+            title: "Graphic Identity Showcase",
+            desc: "Visual mockups, color boards, and asset layout structures built using current flat vector rules.",
+            tech: ["Figma", "Canva Pro", "Vector Styling"],
+            link: "https://example.com"
+          }*/
         ];
 
         return (
@@ -493,40 +522,6 @@
           </section>
         );
       };
-	  
-       // Certificates Section
-      const Certificates = () => {
-        const certList = [
-          { title: "Introduction to Quantum Algorithms", issuer: "RGUKT IIIT NUZVID" }
-        ];
-
-        return (
-          <section id="certificates" className="pt-20">
-            <ScrollReveal>
-              <div className="flex items-center gap-4 mb-12">
-                <h2 className="text-3xl font-bold tracking-tight text-white font-sans">Certificates</h2>
-                <div className="h-0.5 flex-1 bg-gradient-to-r from-purple-500 to-transparent" />
-              </div>
-
-              <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                {certList.map((c, i) => (
-                  <div
-                    key={i}
-                    className="p-5 rounded-xl border border-slate-800 bg-slate-900/20 text-center flex flex-col items-center justify-center hover:border-purple-500/30 transition-all"
-                  >
-                    <div className="w-10 h-10 rounded-full bg-cyan-500/10 flex items-center justify-center text-cyan-400 mb-4">
-                      <i data-lucide="award" class="w-5 h-5"></i>
-                    </div>
-                    <h3 className="font-bold text-sm text-slate-200 line-clamp-2">{c.title}</h3>
-                    <p className="text-xs text-slate-500 mt-2 font-mono">{c.issuer}</p>
-                  </div>
-                ))}
-              </div>
-            </ScrollReveal>
-          </section>
-        );
-      };
-      
 
       // Fully Integrated Web3Forms API Contact Form (Direct-to-Email, No Backend Needed)
       const Contact = () => {
@@ -632,17 +627,39 @@
                   </p>
 
                   <div className="space-y-4 pt-4">
+                    {/* Clickable Gmail Link */}
                     <div className="flex items-center gap-3 text-sm">
                       <i data-lucide="mail" class="w-5 h-5 text-cyan-400"></i>
-                      <span>renukamanjari480@gmail.com</span>
+                      <a 
+                        href="mailto:renukamanjari480@gmail.com" 
+                        className="hover:text-cyan-400 transition-colors underline decoration-slate-800 hover:decoration-cyan-400 break-all"
+                      >
+                        renukamanjari480@gmail.com
+                      </a>
                     </div>
+                    {/* Clickable LinkedIn Link with Cleaner Display Text */}
                     <div className="flex items-center gap-3 text-sm">
                       <i data-lucide="linkedin" class="w-5 h-5 text-cyan-400"></i>
-                      <span>https://www.linkedin.com/in/renuka-manjari-gudipati-0b7001371?utm_source=share_via&utm_content=profile&utm_medium=member_android</span>
+                      <a 
+                        href="https://www.linkedin.com/in/renuka-manjari-gudipati-0b7001371?utm_source=share_via&utm_content=profile&utm_medium=member_android" 
+                        target="_blank" 
+                        rel="noreferrer" 
+                        className="hover:text-cyan-400 transition-colors underline decoration-slate-800 hover:decoration-cyan-400 break-all"
+                      >
+                        linkedin.com/in/renuka-manjari-gudipati
+                      </a>
                     </div>
+                    {/* Clickable GitHub Link */}
                     <div className="flex items-center gap-3 text-sm">
                       <i data-lucide="github" class="w-5 h-5 text-cyan-400"></i>
-                      <span>https://github.com/renukamanjari480</span>
+                      <a 
+                        href="https://github.com/renukamanjari480" 
+                        target="_blank" 
+                        rel="noreferrer" 
+                        className="hover:text-cyan-400 transition-colors underline decoration-slate-800 hover:decoration-cyan-400 break-all"
+                      >
+                        github.com/renukamanjari480
+                      </a>
                     </div>
                   </div>
 
@@ -804,7 +821,6 @@
               <About />
               <Skills />
               <Projects />
-              <Certificates />
               <Contact />
             </main>
 
