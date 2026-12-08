@@ -23,10 +23,6 @@ This portfolio reflects my passion for technology, combining modern web developm
 - HTML5
 - CSS3
 
-## 📸 Preview
-
-(Add screenshots of your portfolio here)
-
 ## 🚀 Live Demo
 
 🔗 https://my-portfolio-five-jet-28.vercel.app/
